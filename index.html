@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>FalconFi Tech – Best Software Development Company in Dubai</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="thankyou.css">
+<style>
+:root{--bg:#140808;--bg2:#1c0c0c;--card:#221010;--card2:#2a1414;--red:#d42b2b;--red-dim:#b52020;--red-glow:rgba(212,43,43,0.16);--text:#f0e4e4;--muted:#ded3d3;--border:rgba(212,43,43,0.2);--white:#ffffff}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
+
+/* TOPBAR */
+.topbar{background:#0e0505;border-bottom:1px solid var(--border);padding:7px 32px;display:flex;justify-content:space-between;align-items:center;font-size:.75rem;color:var(--muted)}
+.topbar a{color:var(--muted);text-decoration:none;transition:color .2s}.topbar a:hover{color:var(--red)}
+.topbar-left,.topbar-right{display:flex;gap:20px;align-items:center}
+.topbar-right a{color:var(--muted);font-weight:600;letter-spacing:.04em}.topbar-right a:hover{color:var(--red)}
+.topbar-div{width:1px;height:12px;background:var(--border)}
+
+/* NAV */
+nav{display:flex;align-items:center;justify-content:space-between;padding:0px 32px;position:sticky;top:0;z-index:100;background:rgba(20,8,8,0.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{    height: 60px;
+    object-fit: contain;}
+.logo-fallback{display:flex;align-items:center;gap:8px;font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.1rem;color:var(--text)}
+.btn-consult{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;border:none;border-radius:6px;padding:12px 7px;font-size:.83rem;font-weight:700;cursor:pointer;transition:background .2s;font-family:'Montserrat',sans-serif;letter-spacing:.02em}
+.btn-consult:hover{background:var(--red-dim)}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr 420px;
+  align-items:center;padding:72px 100px 56px;background:radial-gradient(ellipse 65% 55% at 30% 50%,rgba(160,20,20,.14) 0%,transparent 70%),var(--bg);position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23d42b2b' fill-opacity='0.03'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
+.hero-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(212,43,43,.12);border:1px solid var(--border);color:var(--red);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:22px}
+.hero-badge-dot{width:6px;height:6px;background:var(--red);border-radius:50%;animation:pulse 1.8s infinite}
+.hero-btn-whatsapp{
+  width: 30px;
+}
+.hero-btn-botim{
+ width: 18px;
+}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+h1{font-family:'Montserrat',sans-serif;font-size:clamp(2rem,3.8vw,2.9rem);font-weight:900;line-height:1.12;margin-bottom:18px;letter-spacing:-.02em}
+h1 span{color:var(--red)}
+.hero-desc{color:var(--muted);font-size:.88rem;line-height:1.75;margin-bottom:30px;max-width:420px}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+/* CTA BUTTONS — text + icon (desktop) */
+.btn-cta{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border-radius:10px;cursor:pointer;transition:transform .18s,filter .18s,box-shadow .18s;text-decoration:none;border:none;font-family:'Montserrat',sans-serif;font-size:.82rem;font-weight:700;white-space:nowrap;letter-spacing:.02em;flex-shrink:0}
+.btn-cta:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn-cta--whatsapp{background:#25d366;color:#fff;box-shadow:0 4px 16px rgba(37,211,102,.3)}
+.btn-cta--call{background:var(--card2);color:var(--text);border:1px solid rgba(212,43,43,0.35)}
+.btn-cta--call:hover{border-color:var(--red);background:var(--red-glow)}
+.btn-cta--botim{background:#0a84ff;color:#fff;box-shadow:0 4px 16px rgba(10,132,255,.3)}
+#btn-whatsapp{
+ display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 6px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform .18s, filter .18s, box-shadow .18s;
+    text-decoration: none;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: .82rem;
+    font-weight: 700;
+    white-space: nowrap;
+    letter-spacing: .02em;
+    flex-shrink: 0;
+    color: white;
+}
+#btn-botim{
+   display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0px 21px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform .18s, filter .18s, box-shadow .18s;
+    text-decoration: none;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: .82rem;
+    font-weight: 700;
+    white-space: nowrap;
+    letter-spacing: .02em;
+    flex-shrink: 0;
+    color: white;
+    text-align: center;
+}
+/* QUOTE CARD */
+.quote-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;position:relative;z-index:1;box-shadow:0 24px 64px rgba(0,0,0,.5)}
+.quote-card h3{font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:20px;text-align:center}
+.form-group{margin-bottom:14px}
+.form-group label{font-size:.7rem;color:var(--muted);margin-bottom:6px;display:block;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.form-group input,.form-group select{width:100%;background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:10px 14px;color:var(--text);font-size:.85rem;font-family:'Open Sans',sans-serif;outline:none;transition:border-color .2s;appearance:none}
+.form-group input:focus,.form-group select:focus{border-color:var(--red)}
+.form-group input::placeholder{color:var(--muted)}
+.select-wrap{position:relative}.select-wrap::after{content:'▾';position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none;font-size:.8rem}
+/*Thank You */
+.ty-page{display:none;position:fixed;inset:0;z-index:300;background:radial-gradient(ellipse 80% 60% at 50% 30%,rgba(160,20,20,.22) 0%,var(--bg) 70%);align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:32px}
+.ty-page.active{display:flex}
+.ty-badge{display:inline-flex;align-items:center;gap:8px;color:var(--red);font-size:.76rem;font-weight:700;margin-bottom:18px;letter-spacing:.06em;text-transform:uppercase}
+.ty-page h1{font-family:'Montserrat',sans-serif;font-size:clamp(2.8rem,7vw,4.5rem);font-weight:900;margin-bottom:14px;letter-spacing:-.03em}
+.ty-page p{color:var(--muted);font-size:.92rem;line-height:1.7;margin-bottom:30px}
+.btn-visit{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--red);color:var(--text);border-radius:7px;padding:11px 22px;font-size:.86rem;font-weight:700;cursor:pointer;transition:background .2s;font-family:'Montserrat',sans-serif;text-decoration:none}
+.btn-visit:hover{background:var(--red-glow)}
+.ty-socials{display:flex;gap:12px;margin-top:22px;justify-content:center}
+
+/* COUNTRY CODE */
+.phone-row{display:flex;gap:8px}
+.phone-row input{flex:1;min-width:0}
+.country-code-wrap{position:relative;flex-shrink:0}
+.country-code-select{background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:10px 28px 10px 10px;color:var(--text);font-size:.82rem;font-family:'Open Sans',sans-serif;outline:none;cursor:pointer;appearance:none;transition:border-color .2s;white-space:nowrap;min-width:100px}
+.country-code-select:focus{border-color:var(--red)}
+.country-code-wrap::after{content:'▾';position:absolute;right:8px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none;font-size:.75rem}
+.btn-submit{width:100%;background:var(--red);color:#fff;border:none;border-radius:6px;padding:13px;font-size:.88rem;font-weight:700;cursor:pointer;transition:background .2s;font-family:'Montserrat',sans-serif;margin-top:4px;letter-spacing:.03em}
+.btn-submit:hover{background:var(--red-dim)}
+/* VALIDATION */
+.req{color:var(--red);font-size:.75rem}
+.field-err{display:none;font-size:.7rem;color:#ff6b6b;margin-top:5px;font-weight:500}
+.field-err.show{display:block}
+.input-error{border-color:#ff6b6b !important}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border)}
+.stat-item{padding:30px 20px;text-align:center;border-right:1px solid var(--border)}.stat-item:last-child{border-right:none}
+.stat-num{font-family:'Montserrat',sans-serif;font-size:2.2rem;font-weight:900;color:var(--red);line-height:1}
+.stat-label{font-size:.75rem;color:var(--muted);margin-top:6px;font-weight:500}
+
+/* SECTION COMMON */
+.section-header{text-align:center;margin-bottom:52px}
+.section-header h2{font-family:'Montserrat',sans-serif;font-size:clamp(1.5rem,2.8vw,2.1rem);font-weight:800;margin-bottom:12px;letter-spacing:-.02em}
+.section-header h2 span{color:var(--red)}
+.section-header p{color:var(--muted);font-size:.88rem;max-width:500px;margin:0 auto;line-height:1.7}
+
+/* SERVICES */
+.services{padding:72px 32px;background:var(--bg2)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px;margin:0 auto}
+.service-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:26px;transition:border-color .25s,transform .25s,box-shadow .25s;cursor:default}
+.service-card:hover{border-color:var(--red);transform:translateY(-4px);box-shadow:0 12px 36px var(--red-glow)}
+.service-icon{width:40px;height:40px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;color:var(--red)}
+.service-card h4{font-family:'Montserrat',sans-serif;font-size:.9rem;font-weight:700;margin-bottom:8px}
+.service-card p{font-size:.78rem;color:var(--muted);line-height:1.65;margin-bottom:14px}
+.learn-more{font-size:.75rem;color:var(--red);font-weight:700;cursor:pointer;letter-spacing:.02em;transition:opacity .2s}.learn-more:hover{opacity:.7}
+
+/* PORTFOLIO */
+.portfolio{padding:72px 32px;background:var(--bg)}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1000px;margin:0 auto}
+.portfolio-card{border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--card);cursor:pointer;transition:transform .25s,box-shadow .25s}
+.portfolio-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.portfolio-thumb{height:160px;display:flex;align-items:center;justify-content:center;font-size:2.5rem}
+.p-ecom{background:linear-gradient(135deg,#1a0a0a,#3a1515)}
+.p-health{background:linear-gradient(135deg,#0a1a0a,#153a15)}
+.p-fin{background:linear-gradient(135deg,#0a0a1a,#151540)}
+.p-ai{background:linear-gradient(135deg,#1a0a1a,#3a1535)}
+.p-block{background:linear-gradient(135deg,#1a100a,#3a2510)}
+.p-cyber{background:linear-gradient(135deg,#0a1518,#103540)}
+.portfolio-info{padding:18px}
+.portfolio-info h4{font-family:'Montserrat',sans-serif;font-size:.9rem;font-weight:700;margin-bottom:6px}
+.portfolio-info p{font-size:.76rem;color:var(--muted);line-height:1.55}
+.portfolio-tag{display:inline-block;background:var(--red-glow);border:1px solid var(--border);color:var(--red);font-size:.65rem;font-weight:700;padding:3px 10px;border-radius:20px;margin-bottom:10px;letter-spacing:.06em;text-transform:uppercase}
+
+/* TESTIMONIALS */
+.testimonials{padding:72px 32px;background:var(--bg2)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1000px;margin:0 auto}
+.testi-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;transition:border-color .25s,transform .25s}
+.testi-card:hover{border-color:var(--red);transform:translateY(-3px)}
+.testi-quote{font-size:2.8rem;color:var(--red);line-height:.8;margin-bottom:12px;font-family:'Montserrat',sans-serif;font-weight:900;opacity:.4}
+.stars{color:var(--red);font-size:.78rem;margin-bottom:14px;letter-spacing:2px}
+.testi-card p{font-size:.82rem;color:var(--muted);line-height:1.7;margin-bottom:20px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{width:42px;height:42px;border-radius:50%;background:var(--card2);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.85rem;color:var(--red);flex-shrink:0}
+.testi-name{font-family:'Montserrat',sans-serif;font-size:.85rem;font-weight:700}
+.testi-role{font-size:.72rem;color:var(--muted)}
+
+/* CLIENTS TICKER */
+.clients{padding:52px 32px;background:var(--bg);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.clients-label{text-align:center;font-size:.7rem;font-weight:700;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;margin-bottom:28px}
+.ticker-wrap{overflow:hidden;position:relative;mask-image:linear-gradient(to right,transparent,black 10%,black 90%,transparent)}
+.ticker-track{display:flex;gap:14px;animation:ticker 28s linear infinite;width:max-content}
+.ticker-track:hover{animation-play-state:paused}
+@keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.client-chip{display:inline-flex;align-items:center;padding:9px 20px;background:var(--card);border:1px solid var(--border);border-radius:8px;white-space:nowrap;font-family:'Montserrat',sans-serif;font-size:.76rem;font-weight:600;color:var(--muted);flex-shrink:0;transition:color .2s,border-color .2s;cursor:default}
+.client-chip:hover{color:var(--text);border-color:var(--red)}
+
+/* FAQ */
+.faq{padding:72px 32px;background:var(--bg2)}
+.faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.faq-item{background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--red)}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;cursor:pointer;font-family:'Montserrat',sans-serif;font-size:.87rem;font-weight:600;gap:16px;user-select:none}
+.faq-q:hover{color:var(--red)}
+.faq-icon{width:22px;height:22px;border-radius:50%;background:var(--card2);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:.75rem;flex-shrink:0;transition:background .2s,transform .3s;color:var(--muted)}
+.faq-item.open .faq-icon{background:var(--red);color:#fff;border-color:var(--red);transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a-inner{padding:0 22px 18px;font-size:.82rem;color:var(--muted);line-height:1.78}
+.faq-item.open .faq-a{max-height:400px}
+
+/* FOOTER */
+footer{background:#0c0404;border-top:1px solid var(--border)}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:40px;padding:56px 32px 40px}
+.footer-brand img{height:70px;margin-bottom:14px;display:block}
+.footer-brand p{font-size:.78rem;color:var(--muted);line-height:1.7;max-width:260px;margin-bottom:18px}
+.footer-socials{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.soc-ic{width:32px;height:32px;border-radius:7px;display:flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--border);color:var(--muted);transition:background .2s,color .2s,border-color .2s;text-decoration:none;cursor:pointer}
+.soc-ic:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.footer-col h5{font-family:'Montserrat',sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin-bottom:16px}
+.footer-col a{display:block;font-size:.78rem;color:var(--muted);text-decoration:none;margin-bottom:9px;transition:color .2s}.footer-col a:hover{color:var(--red)}
+.fc-contact{display:flex;gap:10px;margin-bottom:12px;font-size:.78rem;color:var(--muted);align-items:flex-start}
+.fc-contact svg{flex-shrink:0;margin-top:2px;color:var(--red)}
+.fc-contact a{color:var(--muted);text-decoration:none;font-size:.78rem;transition:color .2s}.fc-contact a:hover{color:var(--red)}
+
+/* Sister brands */
+.sister-brands-wrap{margin-top:6px}
+.sister-brands-wrap .sb-label{font-size:.68rem;font-weight:700;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.sister-brands{display:flex;gap:8px;flex-wrap:wrap}
+.sister-brand{display:inline-flex;align-items:center;gap:9px;background:var(--card2);border:1px solid var(--border);border-radius:8px;padding:9px 14px;text-decoration:none;transition:border-color .2s,background .2s;min-width:130px}
+.sister-brand:hover{border-color:var(--red);background:var(--red-glow)}
+.sb-icon{width:26px;height:26px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:.6rem;font-weight:900;font-family:'Montserrat',sans-serif;flex-shrink:0}
+.sb-3fi .sb-icon{background:#1e3a5f;color:#60b0ff}
+.sb-vfi .sb-icon{background:#1e3a1e;color:#60d060}
+.sb-text-name{font-family:'Montserrat',sans-serif;font-size:.76rem;font-weight:700;color:var(--text)}
+.sb-text-tag{font-size:.62rem;color:var(--muted)}
+
+.footer-bottom{padding:16px 32px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;font-size:.72rem;color:var(--muted);flex-wrap:wrap;gap:8px}
+.footer-bottom a{color:var(--muted);text-decoration:none}.footer-bottom a:hover{color:var(--red)}
+.fbl{display:flex;gap:18px}
+
+/* FLOATING */
+.floating-cta{position:fixed;bottom:24px;right:24px;z-index:500;display:flex;flex-direction:column;gap:10px;align-items:center}
+.float-btn{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:none;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.4);transition:transform .2s;text-decoration:none;flex-shrink:0}
+.float-btn:hover{transform:scale(1.1)}
+.float-wa{background:#25d366}.float-call{background:var(--red)}.float-botim{background:#0a84ff}
+.whatsapp-icon{
+  width: 45px;
+}
+.hero-btn-botim{
+      width: 40px;
+    height: 40px;
+}
+.botim-icon{
+      width: 40px;
+    height: 40px;
+}
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;z-index:200;background:rgba(8,2,2,.8);backdrop-filter:blur(5px);align-items:center;justify-content:center}
+.modal-overlay.active{display:flex}
+.modal{background:var(--card2);border:1px solid var(--border);border-radius:16px;padding:34px;width:100%;max-width:420px;position:relative;animation:slideUp .3s ease}
+@keyframes slideUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.modal-close{position:absolute;top:14px;right:16px;background:none;border:none;color:var(--muted);font-size:1.2rem;cursor:pointer;width:28px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:color .2s}
+.modal-close:hover{color:var(--text);background:var(--card)}
+.modal h3{font-family:'Montserrat',sans-serif;font-size:1.1rem;font-weight:800;margin-bottom:22px;text-align:center}
+.modal-or{text-align:center;font-size:.7rem;color:var(--muted);margin:14px 0 12px;display:flex;align-items:center;gap:10px}
+.modal-or::before,.modal-or::after{content:'';flex:1;height:1px;background:var(--border)}
+.modal-reach{display:flex;justify-content:center;gap:8px}
+.reach-btn{display:inline-flex;align-items:center;gap:6px;border-radius:7px;padding:9px 15px;font-size:.76rem;font-weight:700;cursor:pointer;text-decoration:none;border:none;font-family:'Montserrat',sans-serif}
+.reach-wa{background:#25d366;color:#fff}
+.reach-call{background:var(--red);color:#fff}
+.reach-botim{background:#0a84ff;color:#fff}
+.modal-reach-whatsapp{
+  width: 25px;
+}
+.modal-reach-botim{
+  width:25px
+}
+/* THANK YOU */
+
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;padding:15px 20px 28px;}
+  .hero-badge{display:none}
+  .hero-btns{display:none}
+  .stats{grid-template-columns:repeat(2,1fr)}.stat-item:nth-child(2){border-right:none}
+  .services-grid,.portfolio-grid,.testi-grid{grid-template-columns:1fr 1fr}
+  .footer-top{grid-template-columns:1fr 1fr;gap:28px}
+  .topbar{display:none}
+  .quote-card{margin:0;width:100%}
+  h1{font-size:1.25rem}
+  .hero-desc{font-size:0.8rem;max-width:100%}
+  .hero-left{
+    padding-left: 1rem;
+  }
+}
+@media(max-width:580px){
+  .services-grid,.portfolio-grid,.testi-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr}
+  nav{padding:0px 16px}
+  .testi-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-left">
+    <a href="tel:+971529265859">📞 +971 52 926 5859</a>
+    <a href="mailto:info@falconfitech.com">✉ <span class="__cf_email__" data-cfemail="a7cec9c1c8e7c1c6cbc4c8c9c1ced3c2c4cf89c4c8ca">info@falconfitech.com</span></a>
+  </div>
+  <div class="topbar-right">
+    <a href="https://www.3fitech.com/" target="_blank">3fitech</a>
+    <div class="topbar-div"></div>
+    <a href="https://vulnfi.com/" target="_blank">Vulnfi</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="https://falconfitech.com" class="logo">
+    <img src="https://falconfitech.com/wp-content/uploads/2025/09/FalconFi-Tech.png" alt="FalconFi Tech" onerror="this.style.display='none';document.getElementById('logo-fb').style.display='flex'"/>
+    <span id="logo-fb" class="logo-fallback" style="display:none">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="#d42b2b"><path d="M3 3l7 18 4-8 8-4L3 3z"/></svg>FalconFi Tech
+    </span>
+  </a>
+  <button class="btn-consult" onclick="openModal()">Free Consultation &nbsp;→</button>
+</nav>
+
+<!-- MAIN PAGE -->
+<div id="main-page">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left" >
+    <div class="hero-badge"><span class="hero-badge-dot"></span>Trusted by 200+ Businesses in UAE</div>
+    <h1>Reliable &amp; <span>Affordable</span><br>IT Solutions</h1>
+    <p class="hero-desc">End-to-end software development, cloud services, AI solutions and 24/7 IT support tailored for your business growth in Dubai &amp; beyond.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/971529265859?text=Hi%2C%20I%27m%20interested%20in%20your%20IT%20services" target="_blank" id="btn-whatsapp" class=" btn-cta--whatsapp">
+        <img class="hero-btn-whatsapp" src="./whatsapp-icon-removebg-preview.png" alt="whatsapp icon">
+        WhatsApp
+      </a>
+      <a href="tel:+971529265859" class="btn-cta btn-cta--call">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.12 2.18 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6z"/></svg>
+        Call Us
+      </a>
+      <a href="botim://call?number=+971529265859" id="btn-botim" class=" btn-cta--botim">
+        <img class="hero-btn-botim" src="./botim.png" alt="botim">
+        Botim
+      </a>
+    </div>
+  </div>
+  <div class="quote-card">
+    <h3>Get a Fast Quote</h3>
+    <div class="form-group"><label>Full Name <span class="req">*</span></label><input id="hero-name" type="text" placeholder="Your Name"/><div class="field-err" id="hero-name-err">Please enter your name</div></div>
+    <div class="form-group"><label>E-mail <span class="req">*</span></label><input id="hero-email" type="email" placeholder="your@email.com"/><div class="field-err" id="hero-email-err">Please enter a valid email</div></div>
+    <div class="form-group">
+      <label>Phone Number <span class="req">*</span></label>
+      <div class="phone-row">
+        <div class="country-code-wrap">
+          <select class="country-code-select" onchange="updateFlag(this,'hero-flag')">
+            <option value="+971" data-flag="🇦🇪">🇦🇪 +971</option>
+            <option value="+91" data-flag="🇮🇳">🇮🇳 +91</option>
+            <option value="+1" data-flag="🇺🇸">🇺🇸 +1</option>
+            <option value="+44" data-flag="🇬🇧">🇬🇧 +44</option>
+            <option value="+61" data-flag="🇦🇺">🇦🇺 +61</option>
+            <option value="+49" data-flag="🇩🇪">🇩🇪 +49</option>
+            <option value="+33" data-flag="🇫🇷">🇫🇷 +33</option>
+            <option value="+966" data-flag="🇸🇦">🇸🇦 +966</option>
+            <option value="+974" data-flag="🇶🇦">🇶🇦 +974</option>
+            <option value="+965" data-flag="🇰🇼">🇰🇼 +965</option>
+            <option value="+968" data-flag="🇴🇲">🇴🇲 +968</option>
+            <option value="+973" data-flag="🇧🇭">🇧🇭 +973</option>
+            <option value="+20" data-flag="🇪🇬">🇪🇬 +20</option>
+            <option value="+65" data-flag="🇸🇬">🇸🇬 +65</option>
+            <option value="+1" data-flag="🇨🇦">🇨🇦 +1</option>
+          </select>
+        </div>
+        <input id="hero-phone" type="tel" placeholder="Enter your phone number"/>
+      </div>
+      <div class="field-err" id="hero-phone-err">Please enter your phone number</div>
+    </div>
+    <div class="form-group">
+      <label>Service Required <span style="color:var(--muted);font-size:.65rem;font-weight:400">(optional)</span></label>
+      <div class="select-wrap"><select id="hero-service">
+        <option value="" disabled selected>Select a Service</option>
+        <option>Website Design &amp; Development</option>
+        <option>Mobile App Development</option>
+        <option>Software Development</option>
+        <option>IT Consultancy</option>
+        <option>Generative AI Development</option>
+        <option>Data Analytics &amp; Business Intelligence</option>
+        <option>Blockchain Development</option>
+        <option>Cyber Security</option>
+        <option>Digital Marketing</option>
+      </select></div>
+    </div>
+    <button class="btn-submit" onclick="validateAndSubmit('hero')">Secure Your Consultation</button>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat-item"><div class="stat-num">200+</div><div class="stat-label">Clients Worldwide</div></div>
+  <div class="stat-item"><div class="stat-num">15+</div><div class="stat-label">Years Experience</div></div>
+  <div class="stat-item"><div class="stat-num">24/7</div><div class="stat-label">Expert Support</div></div>
+  <div class="stat-item"><div class="stat-num">50+</div><div class="stat-label">Certified Experts</div></div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-header">
+    <h2>Our Specialized <span>IT Services</span></h2>
+    <p>Comprehensive technology solutions designed to empower your digital transformation — from Dubai to the world.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+      <h4>IT Consultancy</h4>
+      <p>IT strategy and digital transformation consulting for sustainable business growth and competitive advantage.</p>
+      <div class="learn-more">Learn more →</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+      <h4>Software Development</h4>
+      <p>End-to-end software engineering from concept to production — scalable, secure and built for real results.</p>
+      <div class="learn-more">Learn more →</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+      <h4>Website Design &amp; Development</h4>
+      <p>UX-driven design and SEO-optimized web development that converts visitors into loyal customers.</p>
+      <div class="learn-more">Learn more →</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+      <h4>Mobile App Development</h4>
+      <p>Native &amp; cross-platform mobile apps with seamless backend integration and full app-store support.</p>
+      <div class="learn-more">Learn more →</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+      <h4>Generative AI Development</h4>
+      <p>Design, build and deploy generative AI solutions and multimodal systems for intelligent automation.</p>
+      <div class="learn-more">Learn more →</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></div>
+      <h4>Data Analytics &amp; BI</h4>
+      <p>Turn data into decisions — warehousing, analytics pipelines, dashboards and ML-powered insights.</p>
+      <div class="learn-more">Learn more →</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M10 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2v-3M13 3h8v8M13 11l8-8"/></svg></div>
+      <h4>Blockchain Development</h4>
+      <p>Build decentralized apps, smart contracts, tokens and secure blockchain integrations.</p>
+      <div class="learn-more">Learn more →</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h4>Cyber Security</h4>
+      <p>Secure applications, infrastructure and data — powered by VulnFi expertise with 24/7 threat monitoring.</p>
+      <div class="learn-more">Learn more →</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg></div>
+      <h4>Digital Marketing</h4>
+      <p>Performance-driven marketing to grow traffic, leads and revenue — SEO, PPC, social &amp; content.</p>
+      <div class="learn-more">Learn more →</div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+  <div class="section-header">
+    <h2>Our <span>Portfolio</span></h2>
+    <p>A snapshot of projects we've delivered — from startups to enterprise across UAE and globally.</p>
+  </div>
+  <div class="portfolio-grid">
+    <div class="portfolio-card">
+      <div class="portfolio-thumb p-ecom">🛒</div>
+      <div class="portfolio-info">
+        <div class="portfolio-tag">E-Commerce</div>
+        <h4>Multi-Vendor Marketplace</h4>
+        <p>Scalable e-commerce platform with real-time inventory, payment gateway integration and seller dashboards.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <div class="portfolio-thumb p-health">🏥</div>
+      <div class="portfolio-info">
+        <div class="portfolio-tag">Healthcare</div>
+        <h4>Patient Management System</h4>
+        <p>HIPAA-compliant web app for clinic management, appointment booking and patient records.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <div class="portfolio-thumb p-fin">💳</div>
+      <div class="portfolio-info">
+        <div class="portfolio-tag">FinTech</div>
+        <h4>Digital Wallet App</h4>
+        <p>Cross-platform mobile app for P2P payments with real-time FX rates and biometric authentication.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <div class="portfolio-thumb p-ai">🤖</div>
+      <div class="portfolio-info">
+        <div class="portfolio-tag">Generative AI</div>
+        <h4>AI Content Platform</h4>
+        <p>Multimodal AI platform for automated content generation, SEO optimization and brand voice consistency.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <div class="portfolio-thumb p-block">⛓</div>
+      <div class="portfolio-info">
+        <div class="portfolio-tag">Blockchain</div>
+        <h4>NFT Marketplace</h4>
+        <p>Decentralized marketplace with smart contracts, minting and auction features built on Ethereum.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <div class="portfolio-thumb p-cyber">🔐</div>
+      <div class="portfolio-info">
+        <div class="portfolio-tag">Cyber Security</div>
+        <h4>Vulnerability Assessment Portal</h4>
+        <p>Automated pentest reporting dashboard integrated with VulnFi infrastructure for enterprise compliance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="section-header">
+    <h2>What Our <span>Clients Say</span></h2>
+    <p>Real feedback from real businesses — across UAE, India, Australia, Canada, UK and beyond.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <div class="stars">★★★★★</div>
+      <p>FalconFi Tech transformed how we manage operations. Their tailored software improved efficiency and security across all departments. Truly the best software development company in Dubai — global mindset, local expertise.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">RM</div>
+        <div><div class="testi-name">Rohan Mehta</div><div class="testi-role">CTO, SaaS Startup — India 🇮🇳</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <div class="stars">★★★★★</div>
+      <p>From website development to full digital marketing, they helped us expand into three new markets. Consistent quality, great communication, and they always delivered ahead of schedule. Highly recommended.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">OB</div>
+        <div><div class="testi-name">Olivia Bennett</div><div class="testi-role">Head of Operations — Australia 🇦🇺</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <div class="stars">★★★★★</div>
+      <p>The custom ERP they built streamlined workflows across 6 branches instantly. Proactive team, zero hand-holding needed. We've renewed the contract for a second year — that says everything.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">SM</div>
+        <div><div class="testi-name">Sophia Martinez</div><div class="testi-role">COO, Logistics Group — Canada 🇨🇦</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <div class="stars">★★★★★</div>
+      <p>We hired FalconFi for a blockchain-based supply chain project and they exceeded expectations. Deep technical knowledge, clear milestones, and a product that actually works in production. Exceptional team.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">AK</div>
+        <div><div class="testi-name">Ahmed Al-Kurdi</div><div class="testi-role">VP Technology, Trading Co. — UAE 🇦🇪</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <div class="stars">★★★★★</div>
+      <p>Our mobile app went from concept to App Store in 11 weeks. The design is clean, the performance is excellent and our users love it. FalconFi Tech understood our vision from day one and brought it to life.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">LP</div>
+        <div><div class="testi-name">Liam Parker</div><div class="testi-role">Founder, HealthTech Startup — UK 🇬🇧</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <div class="stars">★★★★★</div>
+      <p>The cybersecurity audit powered by VulnFi uncovered 14 critical vulnerabilities we didn't know existed. Their team patched everything within days. I sleep better knowing our infrastructure is in their hands.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">NJ</div>
+        <div><div class="testi-name">Nadia Johansson</div><div class="testi-role">IT Director, FinTech — Sweden 🇸🇪</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients" id="clients">
+  <div class="clients-label">Trusted by leading global brands</div>
+  <div class="ticker-wrap">
+    <div class="ticker-track" id="ticker">
+      <div class="client-chip">Reproscol</div><div class="client-chip">Yin Yoga Bali</div>
+      <div class="client-chip">Neuroemotion</div><div class="client-chip">BR Project</div>
+      <div class="client-chip">UA Consultants</div><div class="client-chip">Vikrannt</div>
+      <div class="client-chip">Nawegoo</div><div class="client-chip">Locie</div>
+      <div class="client-chip">Design Solutions</div><div class="client-chip">Keonos</div>
+      <div class="client-chip">Monza</div><div class="client-chip">Notter Nuthin</div>
+      <div class="client-chip">Roam Maldives</div>
+      <!-- duplicate -->
+      <div class="client-chip">Reproscol</div><div class="client-chip">Yin Yoga Bali</div>
+      <div class="client-chip">Neuroemotion</div><div class="client-chip">BR Project</div>
+      <div class="client-chip">UA Consultants</div><div class="client-chip">Vikrannt</div>
+      <div class="client-chip">Nawegoo</div><div class="client-chip">Locie</div>
+      <div class="client-chip">Design Solutions</div><div class="client-chip">Keonos</div>
+      <div class="client-chip">Monza</div><div class="client-chip">Notter Nuthin</div>
+      <div class="client-chip">Roam Maldives</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="section-header">
+    <h2>Frequently Asked <span>Questions</span></h2>
+    <p>Everything you need to know about our services. Still have questions? Just reach out.</p>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What services does FalconFiTech offer?<span class="faq-icon">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">We provide end-to-end IT solutions including mobile app development, website development, fintech software development, custom software solutions, and digital transformation services tailored to your business needs.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How much does it cost to develop an app or website?<span class="faq-icon">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">The cost depends on your project requirements, features, and complexity. Basic websites start from affordable pricing, while custom apps may vary. Contact us for a free quote.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How long does it take to complete a project?<span class="faq-icon">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">Project timelines vary based on scope. A basic website may take 7–10 days, while complex applications can take 3–8 weeks or more.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Do you provide custom solutions for startups?<span class="faq-icon">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">Yes, we specialize in building scalable and budget-friendly solutions for startups, helping them launch quickly and grow efficiently.
+.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Will I get support after project completion?<span class="faq-icon">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">Absolutely! We offer post-launch support, maintenance, and updates to ensure your system runs smoothly.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Do you offer SEO and digital marketing services?<span class="faq-icon">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">Yes, we provide SEO, Google Ads, social media marketing, and complete digital marketing solutions to help your business grow online.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="https://falconfitech.com/wp-content/uploads/2025/09/FalconFi-Tech.png" alt="FalconFi Tech"/>
+      <p>At FalconFi Tech, we merge innovation, strategy, and technology to empower global business growth. From custom apps to AI — measurable, performance-driven results.</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/company/falconfitech" target="_blank" class="soc-ic" title="LinkedIn"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="https://www.facebook.com/falconfitech/" target="_blank" class="soc-ic" title="Facebook"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="https://x.com/FalconFi_Tech" target="_blank" class="soc-ic" title="X"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://www.instagram.com/falconfitech/" target="_blank" class="soc-ic" title="Instagram"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="https://www.youtube.com/@FalconFiTech" target="_blank" class="soc-ic" title="YouTube"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58zM9.75 15.02V8.98L15.5 12z"/></svg></a>
+        <a href="https://www.tiktok.com/@falconfitech" target="_blank" class="soc-ic" title="TikTok"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/></svg></a>
+      </div>
+
+      <!-- Sister brands -->
+      <div class="sister-brands-wrap">
+        <div class="sb-label">Our Group Companies</div>
+        <div class="sister-brands">
+          <a href="https://www.3fitech.com/" target="_blank" class="sister-brand sb-3fi">
+            <div class="sb-icon">3FI</div>
+            <div><div class="sb-text-name">3fitech.com</div><div class="sb-text-tag">IT Infrastructure</div></div>
+          </a>
+          <a href="https://vulnfi.com/" target="_blank" class="sister-brand sb-vfi">
+            <div class="sb-icon">VFI</div>
+            <div><div class="sb-text-name">vulnfi.com</div><div class="sb-text-tag">Cyber Security</div></div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a href="https://falconfitech.com/" target="_blank">Home</a>
+      <a href="https://falconfitech.com/about/" target="_blank">About Us</a>
+      <a href="https://falconfitech.com/services/" target="_blank">Services</a>
+      <a href="https://falconfitech.com/blog/" target="_blank">Blog</a>
+      <a href="https://falconfitech.com/career/" target="_blank">Career</a>
+      <a href="https://falconfitech.com/contact/" target="_blank">Contact Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a href="https://falconfitech.com/website-development/" target="_blank">Website Development</a>
+      <a href="https://falconfitech.com/mobile-app-developments/" target="_blank">Mobile App Dev</a>
+      <a href="https://falconfitech.com/software-development/" target="_blank">Software Development</a>
+      <a href="https://falconfitech.com/generative-ai/" target="_blank">Generative AI</a>
+      <a href="https://falconfitech.com/blockchain-development/" target="_blank">Blockchain Dev</a>
+      <a href="https://falconfitech.com/cyber-security/" target="_blank">Cyber Security</a>
+      <a href="https://falconfitech.com/digital-marketing/" target="_blank">Digital Marketing</a>
+      <a href="https://falconfitech.com/it-consulting/" target="_blank">IT Consulting</a>
+      <a href="https://falconfitech.com/data-analytics-business-intelligence/" target="_blank">Data Analytics &amp; BI</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <div class="fc-contact">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 013.07 10.8 2 2 0 012.11 0h3a2 2 0 012 1.72 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6z"/></svg>
+        <a href="tel:+971529265859">+971 52 926 5859</a>
+      </div>
+      <div class="fc-contact">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <a href="mailto:info@falconfitech"><span class="__cf_email__" data-cfemail="20494e464f6046414c434f4e4649544543480e434f4d">info@falconfitech</span></a>
+      </div>
+      <div class="fc-contact">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Premises No. 69301-001, IFZA Business Park, DDP Dubai, UAE</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025 <a href="https://falconfitech.com/" target="_blank">FalconFi Tech</a>. All Rights Reserved. | Sister brands: <a href="https://www.3fitech.com/" target="_blank">3fitech.com</a> &amp; <a href="https://vulnfi.com/" target="_blank">vulnfi.com</a></span>
+    <div class="fbl">
+      <a href="https://falconfitech.com/terms-and-conditions/" target="_blank">Terms</a>
+      <a href="https://falconfitech.com/privacy-policy/" target="_blank">Privacy</a>
+      <a href="https://falconfitech.com/cookie-policy/" target="_blank">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+</div><!-- /main-page -->
+
+<!-- FLOATING CTA -->
+<div class="floating-cta" id="floating-cta">
+  <a href="botim://call?number=+971529265859" class="float-btn float-botim" title="Botim">
+    <img src="./botim.png" class="botim-icon" alt="">
+  </a>
+  <a href="tel:+971529265859" class="float-btn float-call" title="Call">
+    <img src="./phone icon.png" width="20" height="20"</a>
+  <a href="https://wa.me/971529265859" target="_blank" class="float-btn float-wa" title="WhatsApp">
+    <img class="whatsapp-icon" src="./whatsapp-icon-removebg-preview.png" alt=""></a>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h3>Get a Fast Quote</h3>
+    <div class="form-group"><label>Full Name <span class="req">*</span></label><input id="modal-name" type="text" placeholder="Your Name"/><div class="field-err" id="modal-name-err">Please enter your name</div></div>
+    <div class="form-group"><label>E-mail <span class="req">*</span></label><input id="modal-email" type="email" placeholder="your@email.com"/><div class="field-err" id="modal-email-err">Please enter a valid email</div></div>
+    <div class="form-group">
+      <label>Phone Number <span class="req">*</span></label>
+      <div class="phone-row">
+        <div class="country-code-wrap">
+          <select class="country-code-select" onchange="updateFlag(this,'modal-flag')">
+            <option value="+971" data-flag="🇦🇪">🇦🇪 +971</option>
+            <option value="+91" data-flag="🇮🇳">🇮🇳 +91</option>
+            <option value="+1" data-flag="🇺🇸">🇺🇸 +1</option>
+            <option value="+44" data-flag="🇬🇧">🇬🇧 +44</option>
+            <option value="+61" data-flag="🇦🇺">🇦🇺 +61</option>
+            <option value="+49" data-flag="🇩🇪">🇩🇪 +49</option>
+            <option value="+33" data-flag="🇫🇷">🇫🇷 +33</option>
+            <option value="+966" data-flag="🇸🇦">🇸🇦 +966</option>
+            <option value="+974" data-flag="🇶🇦">🇶🇦 +974</option>
+            <option value="+965" data-flag="🇰🇼">🇰🇼 +965</option>
+            <option value="+968" data-flag="🇴🇲">🇴🇲 +968</option>
+            <option value="+973" data-flag="🇧🇭">🇧🇭 +973</option>
+            <option value="+20" data-flag="🇪🇬">🇪🇬 +20</option>
+            <option value="+65" data-flag="🇸🇬">🇸🇬 +65</option>
+            <option value="+1" data-flag="🇨🇦">🇨🇦 +1</option>
+          </select>
+        </div>
+        <input id="modal-phone" type="tel" placeholder="Enter your phone number"/>
+      </div>
+      <div class="field-err" id="modal-phone-err">Please enter your phone number</div>
+    </div>
+    <div class="form-group">
+      <label>Service Required <span style="color:var(--muted);font-size:.65rem;font-weight:400">(optional)</span></label>
+      <div class="select-wrap"><select id="modal-service">
+        <option value="" disabled selected>Select a Service</option>
+        <option>Website Design &amp; Development</option>
+        <option>Mobile App Development</option>
+        <option>Software Development</option>
+        <option>IT Consultancy</option>
+        <option>Generative AI Development</option>
+        <option>Data Analytics &amp; BI</option>
+        <option>Blockchain Development</option>
+        <option>Cyber Security</option>
+        <option>Digital Marketing</option>
+      </select></div>
+    </div>
+    <button class="btn-submit" onclick="validateAndSubmit('modal')">Submit</button>
+    <div class="modal-or">or reach us directly</div>
+    <div class="modal-reach">
+      <a href="https://wa.me/971529265859" id="btn-whatsapp" target="_blank" class="reach-wa">
+        <img src="./whatsapp-icon-removebg-preview.png" class="modal-reach-whatsapp" alt="whataspp">
+        WhatsApp</a>
+      <a href="tel:+971529265859" class="reach-btn reach-call"><svg width="12" height="12" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 013.07 10.8 2 2 0 012.11 0h3a2 2 0 012 1.72 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6z"/></svg> Call</a>
+      <a href="botim://call?number=+971529265859" id="btn-botim" class="reach-btn reach-botim">
+        <img src="./botim.png" class="modal-reach-botim" alt="botim">
+        Botim</a>
+    </div>
+  </div>
+</div>
+
+<!-- THANK YOU -->
+ <div class="ty-page" id="thank-you-page">
+  <div class="ty-badge"><span style="width:6px;height:6px;background:var(--red);border-radius:50%;display:inline-block"></span>Trusted by 200+ Businesses in UAE</div>
+  <h1>Thank You!</h1>
+  <p>Your request has been successfully submitted.<br>Our team will contact you shortly.</p>
+  <a href="https://falconfitech.com/" target="_blank" class="btn-visit">Visit Our Website &nbsp;→</a>
+  <div class="ty-socials">
+    <a href="https://wa.me/971529265859" target="_blank" id class="float-btn float-wa" style="width:42px;height:42px">
+      <img src="./whatsapp-icon-removebg-preview.png" style="width: 35px;" alt="whatsapp">
+    </a>
+    <a href="tel:+971529265859" class="float-btn float-call" style="width:42px;height:42px"><svg width="18" height="18" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 013.07 10.8 2 2 0 012.11 0h3a2 2 0 012 1.72 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6z"/></svg></a>
+    <a href="botim://call?number=+971529265859" class="float-btn float-botim" style="width:42px;height:42px">
+      <img src="./botim.png" alt="botim" style="width:35px;">
+    </a>
+  </div>
+</div> 
+
+<script>
+// ── PASTE YOUR GOOGLE APPS SCRIPhttpsT WEB APP URL HERE ──────────
+var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxFFeMQyYkUmULCj8K3YdRlm0zzvSSkdfgqgg9CbJ3SGmPPWsXuK-clcA4nhIajuY3W/exec";
+// ────────────────────────────────────────────────────────────
+
+function openModal(){document.getElementById('modal-overlay').classList.add('active');document.body.style.overflow='hidden'}
+function closeModal(){document.getElementById('modal-overlay').classList.remove('active');document.body.style.overflow=''}
+
+function showSuccess(){
+  document.getElementById('main-page').style.display='none';
+  document.getElementById('floating-cta').style.display='none';
+  document.getElementById('thank-you-page').classList.add('active');
+ window.location.href = 'thankyou.html' 
+}
+
+function setSubmitting(btn, loading){
+  if(loading){
+    btn.disabled = true;
+    btn._orig = btn.textContent;
+    btn.textContent = 'Submitting…';
+    btn.style.opacity = '0.75';
+  } else {
+    btn.disabled = false;
+    btn.textContent = btn._orig || 'Submit';
+    btn.style.opacity = '1';
+  }
+}
+
+function validateAndSubmit(prefix){
+  var ok = true;
+  var name = document.getElementById(prefix+'-name');
+  var nameErr = document.getElementById(prefix+'-name-err');
+  if(!name.value.trim()){name.classList.add('input-error');nameErr.classList.add('show');ok=false;}
+  else{name.classList.remove('input-error');nameErr.classList.remove('show');}
+
+  var email = document.getElementById(prefix+'-email');
+  var emailErr = document.getElementById(prefix+'-email-err');
+  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if(!emailRe.test(email.value.trim())){email.classList.add('input-error');emailErr.classList.add('show');ok=false;}
+  else{email.classList.remove('input-error');emailErr.classList.remove('show');}
+
+  var phone = document.getElementById(prefix+'-phone');
+  var phoneErr = document.getElementById(prefix+'-phone-err');
+  if(!phone.value.trim()){phone.classList.add('input-error');phoneErr.classList.add('show');ok=false;}
+  else{phone.classList.remove('input-error');phoneErr.classList.remove('show');}
+
+  if(!ok) return;
+
+  // Gather country code from the select sibling
+  var ccSelect = phone.closest('.phone-row').querySelector('.country-code-select');
+  var countryCode = ccSelect ? ccSelect.value : '+971';
+
+  // Gather service
+  var serviceEl = document.getElementById(prefix+'-service');
+  var service = serviceEl && serviceEl.value ? serviceEl.value : '';
+
+  var payload = {
+    name:        name.value.trim(),  
+    email:       email.value.trim(),
+    countryCode: countryCode,
+    phone:       phone.value.trim(),
+    service:     service ? service : "N/A",
+    source:      prefix === 'hero' ? 'Hero Form' : 'Popup Modal'
+  };
+
+  var btn = document.querySelector(
+    prefix === 'hero'
+      ? '.quote-card .btn-submit'
+      : '.modal .btn-submit'
+  );
+  setSubmitting(btn, true);
+
+  // Submit to Google Apps Script
+  fetch(SCRIPT_URL, {
+    method:  'POST',
+    mode:    'no-cors',           // GAS requires no-cors
+    headers: {'Content-Type': 'application/json'},
+    body:    JSON.stringify(payload)
+  })
+  .then(function(){
+    setSubmitting(btn, false);
+    if(prefix === 'modal') closeModal();
+    showSuccess();
+  })
+  .catch(function(err){
+    setSubmitting(btn, false);
+    // Still show success to user — entry may have gone through
+    // (no-cors means we can't read the response)
+    if(prefix === 'modal') closeModal();
+    showSuccess();
+    console.warn('Submission error:', err);
+  });
+}
+
+document.getElementById('modal-overlay').addEventListener('click', function(e){if(e.target===this)closeModal()})
+function toggleFaq(el){var item=el.parentElement;var wasOpen=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open')});if(!wasOpen)item.classList.add('open')}
+</script>
+</body>
+</html>
